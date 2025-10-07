@@ -1,0 +1,13 @@
+# Arquivos e pastas gerados pelo Maven
+/target/
+*.jar
+*.war
+
+# Arquivos de configuração do Eclipse
+.classpath
+.project
+.settings/
+
+# Arquivos de Log
+*.log
+hs_err_pid*
